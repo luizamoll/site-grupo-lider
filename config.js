@@ -1,6 +1,13 @@
-// Configuração do site — troque aqui sem mexer no HTML.
+// Configuração institucional. Não colocar credenciais ou dados privados neste arquivo público.
 window.SITE = {
-  whatsapp: '55310000000000',          // TROCAR pelo WhatsApp do Grupo Líder (55 + DDD + número)
-  whatsappTexto: '(31) 0000-0000',     // como aparece escrito na página
-  mensagem: 'Olá! Vim pelo site do Grupo Líder e quero saber mais sobre os lotes.'
+ whatsapp: '',
+ whatsappTexto: '',
+ mensagem: 'Olá! Vim pelo site do Grupo Líder e quero saber mais sobre os lotes.',
+ // Fotos reais: substituir src e definir illustrative: false apenas após validação.
+ scenes: {
+  hero: {src:'img/paisagem-preview.webp',illustrative:true},
+  intro: {src:'img/paisagem-preview.webp',illustrative:true},
+  residencial: {src:'img/paisagem-preview.webp',illustrative:true},
+  map: {src:'img/paisagem-preview.webp',illustrative:true}
+ }
 };
