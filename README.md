@@ -1,18 +1,23 @@
-# Site — Grupo Líder Empreendimentos
+# Grupo Líder — redesign editorial
+Site institucional estático em HTML/CSS/JS. Sem dependências de build, sem backend e totalmente separado do Imob Control.
 
-Site institucional (Lagoa Santa/MG). HTML + CSS puro, sem build.
+## Preview
+Abra index.html ou sirva o diretório por HTTP. A branch de redesign não altera a publicação principal.
 
-## Arquivos
-- `index.html` — páginas (Início, Quem somos, Empreendimentos, Como comprar, Contato)
-- `style.css` — visual
-- `config.js` — número de WhatsApp e mensagem padrão
+## Interações
+- Menu móvel expansível e navegável por teclado.
+- Exploração interativa por hotspots e botões alternativos.
+- Ampliação de imagens via dialog nativo.
+- Respeito à preferência de movimento reduzido.
+- WhatsApp só abre após configurar número válido.
 
-## Pendências do cliente
-- [ ] WhatsApp oficial (trocar em `config.js`)
-- [ ] Logo e cores
-- [ ] Fotos (aérea, loteamentos, equipe) — trocar os blocos `.foto`
-- [ ] Nomes e dados reais dos empreendimentos
-- [ ] Domínio (ex.: grupoliderempreendimentos.com.br)
+## Antes de publicar
+- Confirmar número e formatação do WhatsApp em config.js.
+- Confirmar nome, endereço, metragens, condições comerciais, documentação e demais informações.
+- Substituir imagens ilustrativas por fotografias de uso autorizado, com texto alternativo adequado.
+- Configurar cada cena em config.js; para fotos reais remover marcador apenas após checagem de origem.
+- O mapa é conceitual. Não remover o aviso nem apresentar os polígonos como limites reais sem planta validada. Ajustar os polígonos e pontos de acordo com levantamento autorizado.
+- Confirmar material de divulgação Mirante do Rio, logotipo, domínio e canais oficiais.
+- Nenhuma integração ao Imob Control, disponibilidade em tempo real ou reserva de lotes faz parte desta versão.
 
-## Publicação
-GitHub Pages (branch `main`, pasta raiz). Depois apontar o domínio do cliente.
+A fotografia panorâmica de demonstração foi gerada artificialmente e não representa o imóvel. Mantém-se sinalizada em todas as áreas.
