@@ -1,6 +1,19 @@
 (() => {
 'use strict';
 const cfg=window.SITE||{};
+const motion=document.querySelector('.hero-motion'),hero=document.querySelector('.hero');
+if(motion&&hero&&window.matchMedia&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+ motion.hidden=false;
+ motion.addEventListener('click',()=>{
+  const paused=motion.getAttribute('aria-pressed')!=='true';
+  hero.classList.toggle('motion-paused',paused);
+  motion.setAttribute('aria-pressed',String(paused));
+  motion.setAttribute('aria-label',paused?'Retomar movimento da abertura':'Pausar movimento da abertura');
+ });
+ // O controle só é necessário enquanto a imagem está em movimento.
+ const picture=hero.querySelector('.hero-image');
+ picture?.addEventListener('animationend',e=>{if(e.animationName==='cinematic-pan'){motion.hidden=true;}});
+}
 const menu=document.querySelector('.menu-toggle'),nav=document.querySelector('#navigation');
 function closeMenu(){menu.setAttribute('aria-expanded','false');nav.classList.remove('open');}
 menu.addEventListener('click',()=>{const open=menu.getAttribute('aria-expanded')==='true';if(open)closeMenu();else{menu.setAttribute('aria-expanded','true');nav.classList.add('open');}});
