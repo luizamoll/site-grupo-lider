@@ -1,4 +1,14 @@
-:root{--verde:#2f4a3a;--verde2:#3f6650;--terra:#b7794a;--bege:#f5efe6;--texto:#2a2a26;--cinza:#6b6a62;--linha:#e4ddd1}
+/* Identidade: vermelho + dourado (logo do Grupo Líder) */
+:root{--verde:#a3161c;--verde2:#c4232a;--terra:#b8913f;--bege:#f8f2e7;--texto:#2a2523;--cinza:#6e6460;--linha:#eadfcd}
+.marca{display:flex;align-items:center;gap:10px}
+.marca img{width:46px;height:46px;border-radius:50%}
+.marca span{display:block}
+.foto{background-size:cover;background-position:center}
+.foto.tem-img::after{display:none}
+.faixa{background:linear-gradient(90deg,#8e1218,#a3161c 50%,#8e1218)}
+.faixa b{color:#f1d58a}
+.verde{background:linear-gradient(160deg,#8e1218,#a3161c)}
+.selo{border:1px solid #e9d6a6}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{font-family:Inter,system-ui,sans-serif;color:var(--texto);background:#fffdf9;line-height:1.65}
